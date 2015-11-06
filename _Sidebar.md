@@ -1,2 +1,1 @@
-just a test
-home
+Just a test
